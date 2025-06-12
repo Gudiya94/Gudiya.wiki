@@ -21,3 +21,5 @@ Adhere to the steps below to get the Phantom Wallet app on your smartphone. In t
 1. After that, you should set up a new wallet or import the existing one. 
 
 
+
+
