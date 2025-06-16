@@ -1,3 +1,11 @@
+# Table Of Content 
+1. [How Does Phantom Wallet Extension Work?](#how-does-phantom-wallet-extension-work)
+2. [What Are The Major Features Of Phantom Wallet Extension?](#what-are-the-major-features-of-phantom-wallet-extension)
+3. [How To Install Phantom Wallet Extension For Desktop?](#how-to-install-phantom-wallet-extension-for-desktop)
+4. [How To Download Phantom Wallet App?](#how-to-download-phantom-wallet-app)
+5. [Instructions To Set Up Phantom Wallet Extension](#instructions-to-set-up-phantom-wallet-extension)
+6. [Final Words](#final-words)
+
 # How Does Phantom Wallet Extension Work? 
 Wish to dive into the world of Solana? The foremost thing you need is a secure and customer-friendly digital currency wallet. Phantom Wallet Extension is the leading and widely used wallet to explore the world of Solana, which is available for desktop as well as mobile app. Phantom is a self-custodial crypto wallet and browser extension that can manage your virtual assets and connect with the digital applications and smart contracts. Continue reading the information below to know about how to download and use Phantom Wallet Extension on your desktop and mobile. 
 
