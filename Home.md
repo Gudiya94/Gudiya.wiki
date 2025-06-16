@@ -55,6 +55,7 @@ Here is what you should do to set up a new wallet on your smartphone:
 ## Final Words 
 The Phantom Wallet Extension provides a seamless and secure solution to handle your digital assets directly from your desktop browser and smartphone. With its easy-to-use interface and top-notch safety measures, users can set up new wallets, securely keep private keys, and interact with decentralized applications (dApps) without any hassle. Its encryption protocols and backup options ensure peace of mind, making it a reliable option for cryptocurrency users.
 
+{gudiyagoswami}(mailto:gudiyagoswami94@gmail.com)
 
 
 
