@@ -39,6 +39,12 @@ Adhere to the steps below to get the Phantom Wallet app on your smartphone. In t
 1. Now, to install the Phantom Wallet app on your smartphone, tap the Get button (a cloud icon with a downward arrow).
 1. After that, you should set up a new wallet or import the existing one.
 
+<div align="left">
+              <a href="https://www.youtube.com/watch?v=CoyvAyxX0aw">
+                     <img src="https://img.youtube.com/vi/CoyvAyxX0aw/0.jpg"style="width:100%;">
+              </a>
+</div> 
+
 ## Instructions To Set Up Phantom Wallet Extension 
 Read the below sections to know how to create a new Phantom Wallet on your desktop and smartphone. 
 
@@ -65,11 +71,7 @@ The Phantom Wallet Extension provides a seamless and secure solution to handle y
 
 {gudiyagoswami}(mailto:gudiyagoswami94@gmail.com)
 
-<div align="left">
-              <a href="https://www.youtube.com/watch?v=CoyvAyxX0aw">
-                     <img src="https://img.youtube.com/vi/Z-CoyvAyxX0aw/o.jpg"style="width:100%;">
-              </a>
-</div>        
+       
 
 
  
