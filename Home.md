@@ -21,6 +21,7 @@ Wish to dive into the world of Solana? The foremost thing you need is a secure a
 Following are the simple instructions you should follow to download the Phantom Wallet on your Desktop. Here we are downloading the wallet extension on Chrome. However, you can download it on Brave, Firefox, and Edge. 
 
 ### Getting Phantom Wallet Extension For Chrome
+https://github.com/Gudiya94/Gudiya/blob/main/Phantom%20Wallet%20Extension.jpg?raw=true
 * To begin, launch the Chrome web browser and move to the Chrome Web Store.
 * Then, write "Phantom Wallet" into the upper-left search field and hit the Enter key.
 * From the search results, pick the official Phantom Wallet addon. 
