@@ -1,5 +1,6 @@
 # How To Reset Gmail Password? 
-Restoring access of your Gmail account is quite simple and quick by resetting the password. For this you should go through Google's account recovery procedure, which includes validating your identity and generating a new password. You can reset your password via your recovery email or mobile number registered with your account. This guide will walk you through the step-by-step procedure. 
+Restoring access of your Gmail account is quite simple and quick by resetting the password. For this you should go through Google's account recovery procedure, which includes validating your identity and generating a new password. You can reset your password via your recovery email or mobile number registered with your account. This guide will walk you through the step-by-step procedure.
+[Alt text]() 
 * Move to the Gmail login page. 
 * Verify your identity either through your recover email or phone number. 
 * After verifying your identity, you must create a new  password. 
