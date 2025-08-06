@@ -7,7 +7,7 @@ To turn on the dark mode of your Chrome browser, follow these steps:
 * Select the Mode drop-down menu. 
 * Tap on the Dark button. 
 
-![Enable Dark Mode In Chrome](https://raw.githubusercontent.com/Gudiya94/Gudiya/refs/heads/main/Chrome%20dark%20mode.webp?raw=ture)
+![Chrome Dark Mode Setting](https://raw.githubusercontent.com/Gudiya94/Gudiya/refs/heads/main/Chrome%20dark%20mode.webp?raw=ture)
 
 * Tap Theme and select Dark. 
 
